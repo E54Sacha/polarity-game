@@ -1,0 +1,7 @@
+{
+    "name": "Magnet.Editor",
+    "rootNamespace": "",
+    "references": ["Magnet.Game"],
+    "includePlatforms": ["Editor"],
+    "autoReferenced": false
+}

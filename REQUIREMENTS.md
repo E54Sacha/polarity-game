@@ -69,10 +69,11 @@ Each day ends on something you can demo.
 - **Demo at the end of the day:** in the browser and on the phone, switching polarity pulls or pushes the player around one magnet ✅
 
 ### Day 2: The game
-- [ ] Magnet strength and range tuned, magnets of both polarities, solid ground and walls
-- [ ] Hazards (death and respawn), goal, player state machine (playing, dying, level complete)
-- [ ] Levels 1 to 5, each adding one idea, with instant restart
-- [ ] Colour palette so polarity is readable at a glance
+- [x] Magnet strength and range tuned, magnets of both polarities, solid ground and walls
+- [x] Hazards (death and respawn), goal, player state machine (playing, dying, level complete)
+- [x] Levels 1 to 5, each adding one idea, with instant restart
+- [x] Colour palette so polarity is readable at a glance
+- [x] Play-mode tests: each level's recorded solution finishes it, and holding right alone doesn't (10 tests)
 - **Demo at the end of the day:** all 5 levels can be finished from start to end
 
 ### Day 3: Menu, phone and telemetry
