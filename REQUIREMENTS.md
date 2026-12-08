@@ -60,13 +60,13 @@ Things I'll be tempted to add, but won't in this version:
 Each day ends on something you can demo.
 
 ### Day 1: Set up and feel the magnet
-- [ ] Before the day: install Unity Hub's Unity 6 LTS with the WebGL Build Support module (~10 GB), and create an itch.io account
-- [ ] Read the Unity MCP server's source; install it only if it's safe, and connect it
-- [ ] Unity 2D project in this repo, with a Unity `.gitignore`
-- [ ] A player, one magnet and the polarity switch: pulled in one mode, pushed in the other
-- [ ] First WebGL build, uploaded to itch.io as a private draft
-- [ ] Try it on the real targets: your desktop browser and your iPhone
-- **Demo at the end of the day:** in the browser and on the phone, switching polarity pulls or pushes the player around one magnet
+- [x] Before the day: install Unity Hub's Unity 6 LTS with the WebGL Build Support module (~10 GB), and create an itch.io account (Unity 6000.0.85f2)
+- [x] Read the Unity MCP server's source; install it only if it's safe, and connect it (MCP for Unity 10.3.0, telemetry off, stdio bridge because port 8080 is taken on this PC)
+- [x] Unity 2D project in this repo, with a Unity `.gitignore`
+- [x] A player, one magnet and the polarity switch: pulled in one mode, pushed in the other (test level: ceiling bar, floor pad, goal)
+- [x] First WebGL build (4 MB): served from the PC on the local network for the phone test; the itch.io private draft moves to Day 3, when friends need a link
+- [x] Try it on the real targets: your desktop browser and your iPhone (both work, 2026-12-09)
+- **Demo at the end of the day:** in the browser and on the phone, switching polarity pulls or pushes the player around one magnet ✅
 
 ### Day 2: The game
 - [ ] Magnet strength and range tuned, magnets of both polarities, solid ground and walls
@@ -80,7 +80,7 @@ Each day ends on something you can demo.
 - [ ] Touch buttons for phones
 - [ ] Portfolio API: `POST` endpoint for runs (validated, rate limited, tested), and a way for me to download them
 - [ ] The game sends each run (random browser id, level, time, deaths with position and cause); a short privacy note in the menu
-- [ ] Share the itch.io link with friends to playtest
+- [ ] Upload the build to itch.io as a private draft, then share the link with friends to playtest
 - **Demo at the end of the day:** a friend plays on their phone, and their runs appear in the API
 
 ### Day 4: Balance and polish
