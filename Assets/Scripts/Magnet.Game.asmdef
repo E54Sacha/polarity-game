@@ -1,6 +1,8 @@
 {
     "name": "Magnet.Game",
     "rootNamespace": "",
-    "references": [],
+    "references": [
+        "UnityEngine.UI"
+    ],
     "autoReferenced": true
 }

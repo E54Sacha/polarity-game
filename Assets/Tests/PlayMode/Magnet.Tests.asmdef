@@ -1,10 +1,19 @@
 {
     "name": "Magnet.Tests",
     "rootNamespace": "",
-    "references": ["Magnet.Game", "UnityEngine.TestRunner", "UnityEditor.TestRunner"],
+    "references": [
+        "Magnet.Game",
+        "UnityEngine.UI",
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner"
+    ],
     "includePlatforms": [],
     "overrideReferences": true,
-    "precompiledReferences": ["nunit.framework.dll"],
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
     "autoReferenced": false,
-    "defineConstraints": ["UNITY_INCLUDE_TESTS"]
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ]
 }

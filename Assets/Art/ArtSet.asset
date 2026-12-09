@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a013d676afff1ce4399014786afe5e89, type: 3}
+  m_Name: ArtSet
+  m_EditorClassIdentifier: 
+  glow: {fileID: 21300000, guid: 8f0b0585daa0fb249a73a507e0083475, type: 3}
+  glowRect: {fileID: 21300000, guid: 998ddd6cfaf68c54a8ef0500a0844d34, type: 3}
+  ring: {fileID: 21300000, guid: 8ea3a5446d33b444d921621f6ad3be3c, type: 3}
+  plus: {fileID: 21300000, guid: 98cde8daf9f8efc44895ee787895057f, type: 3}
+  minus: {fileID: 21300000, guid: 4d505007a64b37745b5cfa55bff42ecb, type: 3}
+  rounded: {fileID: 21300000, guid: f56d9036b7a3fdc499e8d1b10f0d5c04, type: 3}
+  outline: {fileID: 21300000, guid: 57bd3d478b771b2469b38ba953cd51c9, type: 3}
+  glowSprite: {fileID: 2100000, guid: fe67095c2ab44fb4998ac409a9cacd62, type: 2}
+  glowParticle: {fileID: 2100000, guid: 9813e5641857ab44cb1b229cff40ef79, type: 2}
+  regular: {fileID: 12800000, guid: 15e6c64196dd6ff43b474292dfdc88f5, type: 3}
+  bold: {fileID: 12800000, guid: f0b95608332ee604aa68937798090418, type: 3}
+  switchSound: {fileID: 8300000, guid: d2791d8acb1f97d409fe34d212775816, type: 3}
+  deathSound: {fileID: 8300000, guid: efd1eb87944440340aeeb39b023dc160, type: 3}
+  goalSound: {fileID: 8300000, guid: 6b638b6747e8982448ec5954d4a6adb8, type: 3}
+  winSound: {fileID: 8300000, guid: 658db0486c8ba5d44989674527a2310d, type: 3}
+  clickSound: {fileID: 8300000, guid: b379f7113e90736448ff3b5f267cb907, type: 3}

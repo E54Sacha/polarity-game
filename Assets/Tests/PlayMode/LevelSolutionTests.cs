@@ -32,7 +32,7 @@ public class LevelSolutionTests
     [UnityTest]
     public IEnumerator SolutionFinishesTheLevel([ValueSource(nameof(AllLevels))] int level)
     {
-        SceneManager.LoadScene(level - 1); // build index = level number - 1
+        LevelFlow.LoadLevel(level); // build index = level number (the menu is 0)
         yield return null;
         yield return new WaitForFixedUpdate();
 
@@ -70,7 +70,7 @@ public class LevelSolutionTests
     [UnityTest]
     public IEnumerator HoldingRightDoesNotFinishTheLevel([ValueSource(nameof(AllLevels))] int level)
     {
-        SceneManager.LoadScene(level - 1);
+        LevelFlow.LoadLevel(level);
         yield return null;
         yield return new WaitForFixedUpdate();
 

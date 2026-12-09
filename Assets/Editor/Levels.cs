@@ -12,15 +12,21 @@ public static class Levels
 {
     public static readonly string[] Paths = Enumerable.Range(1, 5).Select(n => $"Assets/Scenes/Level{n}.unity").ToArray();
 
+    /// <summary>Every scene of the game, in build order: the menu (index 0), then level n at index n.</summary>
+    public static string[] AllScenes => new[] { MenuBuilder.Path }.Concat(Paths).ToArray();
+
+    static readonly string[] Titles = { "Opposites attract", "Same colours push", "Switch in the air", "Launch", "All together" };
+
     public static void BuildAll()
     {
+        MenuBuilder.Build(Paths.Length, Titles);
         Level1();
         Level2();
         Level3();
         Level4();
         Level5();
-        EditorBuildSettings.scenes = Paths.Select(path => new EditorBuildSettingsScene(path, true)).ToArray();
-        Debug.Log($"Magnet: built {Paths.Length} levels and set them as the build's scenes, in order.");
+        EditorBuildSettings.scenes = AllScenes.Select(path => new EditorBuildSettingsScene(path, true)).ToArray();
+        Debug.Log($"Magnet: built the menu and {Paths.Length} levels, and set them as the build's scenes, in order.");
     }
 
     /// <summary>Walls just outside the camera, so the ball can't roll out of the level.</summary>
@@ -42,7 +48,7 @@ public static class Levels
         level.Magnet(Polarity.South, 1.5f, 7.5f, 4f, 4.5f, range: 5f);
         level.Goal(13f, 0f);
         level.Player(-11.5f, 0f, Polarity.North);
-        level.Save(1, "Opposites attract",
+        level.Save(1, Titles[0],
             "Red and blue pull together. Roll under the blue bar to be lifted, then switch colour to let go.");
     }
 
@@ -59,7 +65,7 @@ public static class Levels
         level.Ground(7f, 15.5f, 2.4f);
         level.Goal(13f, 2.4f);
         level.Player(-11f, 0f, Polarity.South);
-        level.Save(2, "Same colours push",
+        level.Save(2, Titles[1],
             "Matching colours push apart. Rest on the red pad as blue, then switch to red to bounce up.");
     }
 
@@ -76,7 +82,7 @@ public static class Levels
         level.Magnet(Polarity.North, 8f, 14.5f, 4f, 4.5f, range: 5f);
         level.Goal(20f, 0f);
         level.Player(-11.5f, 0f, Polarity.North);
-        level.Save(3, "Switch in the air",
+        level.Save(3, Titles[2],
             "Two bars, two colours. Switch while hanging to jump from one bar to the next.");
     }
 
@@ -92,7 +98,7 @@ public static class Levels
         level.Ground(7f, 18.5f, -1.5f);
         level.Goal(16f, -1.5f);
         level.Player(-5f, 0f, Polarity.South);
-        level.Save(4, "Launch",
+        level.Save(4, Titles[3],
             "Too far to roll. Stick to the red wall as blue, then switch to be launched.");
     }
 
@@ -110,7 +116,7 @@ public static class Levels
         level.Magnet(Polarity.South, -4.5f, 15f, 4.5f, 5f, range: 5f);
         level.Goal(20f, 0f);
         level.Player(-11.5f, 0f, Polarity.South);
-        level.Save(5, "All together",
+        level.Save(5, Titles[4],
             "Bounce, hang, let go. Everything you've learned, in one go.");
     }
 }

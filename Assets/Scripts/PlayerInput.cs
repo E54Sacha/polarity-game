@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.EventSystems;
 
 /// <summary>
 /// Where the player's commands come from. The game uses the keyboard and touch screen; tests swap in a
@@ -10,22 +11,18 @@ public interface IPlayerInput
     void Read(PlayerController player, out float roll, out bool switchPressed, out bool restartPressed);
 }
 
-/// <summary>Keyboard, mouse and (until Day 3's buttons) touch zones.</summary>
+/// <summary>Keyboard, mouse and the on-screen touch buttons.</summary>
 public class DeviceInput : IPlayerInput
 {
     public void Read(PlayerController player, out float roll, out bool switchPressed, out bool restartPressed)
     {
-        roll = Input.GetAxisRaw("Horizontal");
-        switchPressed = Input.GetKeyDown(KeyCode.Space) || Input.GetMouseButtonDown(0);
-        restartPressed = Input.GetKeyDown(KeyCode.R);
+        roll = Mathf.Clamp(Input.GetAxisRaw("Horizontal") + TouchControls.Roll, -1f, 1f);
 
-        // Touch: hold the left or right third of the screen to roll, tap the middle to switch.
-        foreach (Touch touch in Input.touches)
-        {
-            float x = touch.position.x / Screen.width;
-            if (x < 1f / 3f) roll = -1f;
-            else if (x > 2f / 3f) roll = 1f;
-            else if (touch.phase == TouchPhase.Began) switchPressed = true;
-        }
+        // A mouse click switches too, unless it's on a button (Menu, Restart).
+        bool clickOnGame = Input.GetMouseButtonDown(0) &&
+                           (EventSystem.current == null || !EventSystem.current.IsPointerOverGameObject());
+        // "|" (not "||") so the queued tap is always consumed, even when Space is pressed in the same frame.
+        switchPressed = Input.GetKeyDown(KeyCode.Space) | clickOnGame | TouchControls.ConsumeSwitch();
+        restartPressed = Input.GetKeyDown(KeyCode.R) | TouchControls.ConsumeRestart();
     }
 }

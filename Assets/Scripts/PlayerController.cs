@@ -57,6 +57,9 @@ public class PlayerController : MonoBehaviour
     public event Action Restarted;
     public event Action ReachedGoal;
 
+    /// <summary>The ball's colour changed; <c>byPlayer</c> is false when a respawn reset it.</summary>
+    public event Action<Polarity, bool> PolarityChanged;
+
     void Awake()
     {
         body = GetComponent<Rigidbody2D>();
@@ -76,7 +79,7 @@ public class PlayerController : MonoBehaviour
         {
             case PlayerState.Playing:
                 InputSource.Read(this, out rollInput, out bool switchPressed, out bool restartPressed);
-                if (switchPressed) SetPolarity(polarity.Flipped());
+                if (switchPressed) SetPolarity(polarity.Flipped(), byPlayer: true);
                 if (restartPressed)
                 {
                     Respawn();
@@ -164,9 +167,10 @@ public class PlayerController : MonoBehaviour
         body.simulated = next == PlayerState.Playing;
     }
 
-    void SetPolarity(Polarity next)
+    void SetPolarity(Polarity next, bool byPlayer = false)
     {
         polarity = next;
         if (sprite != null) sprite.color = polarity.Colour();
+        PolarityChanged?.Invoke(polarity, byPlayer);
     }
 }

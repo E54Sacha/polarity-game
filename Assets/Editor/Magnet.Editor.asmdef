@@ -1,7 +1,12 @@
 {
     "name": "Magnet.Editor",
     "rootNamespace": "",
-    "references": ["Magnet.Game"],
-    "includePlatforms": ["Editor"],
+    "references": [
+        "Magnet.Game",
+        "UnityEngine.UI"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
     "autoReferenced": false
 }
