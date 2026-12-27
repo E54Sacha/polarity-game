@@ -33,3 +33,6 @@ crashlytics-build.properties
 *.apk
 *.aab
 *.unitypackage
+
+# Playtest data downloaded from the API (players' runs stay out of git)
+/playtest/

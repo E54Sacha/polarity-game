@@ -77,10 +77,10 @@ Each day ends on something you can demo.
 - **Demo at the end of the day:** all 5 levels can be finished from start to end
 
 ### Day 3: Menu, phone and telemetry
-- [ ] Title screen, level select with unlocked levels, progress saved in the browser
-- [ ] Touch buttons for phones
-- [ ] Portfolio API: `POST` endpoint for runs (validated, rate limited, tested), and a way for me to download them
-- [ ] The game sends each run (random browser id, level, time, deaths with position and cause); a short privacy note in the menu
+- [x] Title screen, level select with unlocked levels, progress saved in the browser
+- [x] Touch buttons for phones
+- [x] Portfolio API: `POST` endpoint for runs (validated, rate limited, tested), and a way for me to download them
+- [x] The game sends each run (random browser id, level, time, deaths with position and cause); a short privacy note in the menu
 - [ ] Upload the build to itch.io as a private draft, then share the link with friends to playtest
 - **Demo at the end of the day:** a friend plays on their phone, and their runs appear in the API
 
@@ -91,7 +91,7 @@ Each day ends on something you can demo.
 - **Demo at the end of the day:** the same game, fairer and nicer to play, with a before/after number
 
 ### Day 5: Ship
-- [ ] Particles and CC0 sounds (polarity switch, death, goal)
+- [x] Particles and CC0 sounds (polarity switch, death, goal)
 - [ ] Pick the final name and rename the repo to match it
 - [ ] Public itch.io page with screenshots
 - [ ] Portfolio card with the game playable inside it (`/add-project-to-portfolio`)
