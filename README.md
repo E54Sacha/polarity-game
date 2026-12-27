@@ -78,4 +78,4 @@ REQUIREMENTS.md    scope, day-by-day plan and definition of done
 
 ## License
 
-The code is under the MIT license, see [LICENSE](LICENSE). The sounds are CC0 ([credits](Assets/Audio/CREDITS.md)) and the Exo 2 font is under the [SIL Open Font License](Assets/Art/Fonts/OFL.txt).
+The code and art are under the MIT license, see [LICENSE](LICENSE). The sounds are CC0 ([credits](Assets/Audio/CREDITS.md)) and the Exo 2 font is under the [SIL Open Font License](Assets/Art/Fonts/OFL.txt).
