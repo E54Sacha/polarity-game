@@ -34,7 +34,7 @@ public static class MenuBuilder
         Color soft = new(text.r, text.g, text.b, 0.7f);
 
         string red = ColorUtility.ToHtmlStringRGB(Palette.North), blue = ColorUtility.ToHtmlStringRGB(Palette.South);
-        Text title = Neon.Text("Title", canvas, $"<color=#{red}>MAG</color><color=#{blue}>NET</color>", true, 104, text,
+        Text title = Neon.Text("Title", canvas, $"<color=#{red}>POLA</color><color=#{blue}>RITY</color>", true, 92, text,
             TextAnchor.MiddleCenter, top, new Vector2(0f, -40f), new Vector2(900f, 130f));
         var titleShadow = title.gameObject.AddComponent<Shadow>();
         titleShadow.effectColor = new Color(0f, 0f, 0f, 0.45f);
