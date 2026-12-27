@@ -12,7 +12,7 @@ Copy these into the itch.io project page (Dashboard → Create new project / Edi
 | Classification | Games |
 | Kind of project | HTML (the game is played in the browser) |
 | Pricing | No payments |
-| Uploads | Done by butler: `butler push Builds/WebGL sacha-cn/polarity:html5` (tick "This file will be played in the browser" after the first push) |
+| Uploads | Done by butler: `butler push Builds/WebGL sacha_cn/polarity:html5` (tick "This file will be played in the browser" after the first push) |
 | Embed options | Manually set size 960 × 600 · **Mobile friendly** (landscape) · Fullscreen button on · Click to launch off |
 | Genre | Puzzle (secondary: Platformer) |
 | Tags | magnets, physics, puzzle-platformer, short, minimalist, neon, touch, 2d |
