@@ -8,7 +8,7 @@ using UnityEngine;
 /// </summary>
 public static class MagnetMenu
 {
-    public const string Version = "0.3.0"; // sent with every run, to compare before and after a balance change
+    public const string Version = "0.4.0"; // sent with every run, to compare before and after a balance change
     const string WebGLFolder = "Builds/WebGL";
     const string Sprites = "Assets/Art/Sprites/";
 
@@ -16,7 +16,7 @@ public static class MagnetMenu
     public static void SetUpProject()
     {
         PlayerSettings.companyName = "E54Sacha";
-        PlayerSettings.productName = "Magnet game";
+        PlayerSettings.productName = "Polarity";
         PlayerSettings.bundleVersion = Version;
         EditorSettings.defaultBehaviorMode = EditorBehaviorMode.Mode2D;
 
