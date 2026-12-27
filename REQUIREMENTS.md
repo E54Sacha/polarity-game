@@ -81,21 +81,22 @@ Each day ends on something you can demo.
 - [x] Touch buttons for phones
 - [x] Portfolio API: `POST` endpoint for runs (validated, rate limited, tested), and a way for me to download them
 - [x] The game sends each run (random browser id, level, time, deaths with position and cause); a short privacy note in the menu
-- [ ] Upload the build to itch.io as a private draft, then share the link with friends to playtest
+- [x] Upload the build to itch.io (public since 2026-12-27; no friends were available, so I look for players online: `docs/playtest-posts.md`)
 - **Demo at the end of the day:** a friend plays on their phone, and their runs appear in the API
 
 ### Day 4: Balance and polish
-- [ ] `playtest-analyst` subagent: reads the runs, finds where people die and give up, suggests changes with numbers
+- [x] `playtest-analyst` subagent written (not used on real runs yet): reads the runs, finds where people die and give up, suggests changes with numbers
 - [ ] Apply one balance round and compare before/after (e.g. completion rate of the hardest level)
 - [ ] Fixes and upgrades found by playing it for real, added here as you find them
 - **Demo at the end of the day:** the same game, fairer and nicer to play, with a before/after number
 
 ### Day 5: Ship
 - [x] Particles and CC0 sounds (polarity switch, death, goal)
-- [ ] Pick the final name and rename the repo to match it
-- [ ] Public itch.io page with screenshots
-- [ ] Portfolio card with the game playable inside it (`/add-project-to-portfolio`)
-- [ ] README with GIF (`/write-readme`), release with `/release`, `/learning-log`
+- [x] Pick the final name and rename the repo to match it (Polarity, `polarity-game`)
+- [x] Public itch.io page with screenshots
+- [x] Portfolio card with the game playable inside it (`/add-project-to-portfolio`)
+- [x] README with GIF, licence, interview questions (`docs/INTERVIEW.md`)
+- [ ] Release with `/release`, `/learning-log`
 - **Demo at the end of the day:** a stranger plays it on itch.io or the portfolio
 
 ## Definition of done
@@ -104,10 +105,10 @@ Every item must be testable by someone else.
 
 - [ ] A visitor can play all 5 levels in a desktop browser on itch.io, from the title screen to the last level
 - [ ] A visitor can play it in a phone browser with touch buttons (or, if cut, the page says desktop only)
-- [ ] The portfolio card has the game playable inside it
+- [x] The portfolio card has the game playable inside it
 - [ ] Runs from real players reach the portfolio API, and the API's tests cover the new endpoint
 - [ ] The `playtest-analyst` subagent is in claude-dev-toolkit, and one balance change backed by its report is recorded with a before/after number
-- [ ] README with a gameplay GIF, how to play and how to run it
+- [x] README with a gameplay GIF, how to play and how to run it
 - [ ] At least 3 people other than me have played it
 
 ## Risks

@@ -32,7 +32,7 @@ You're a ball with a magnetic colour. Red and blue pull together. Matching colou
 
 **Playtest data:** each attempt sends anonymous data (level, time, where you died) so I can balance the levels: a random id per browser, no names, no IP addresses. You can turn it off from the menu.
 
-Made in Unity 6 in a week, as part of my portfolio. Code on [GitHub](https://github.com/E54Sacha/unity-game).
+Made in Unity 6 in a week, as part of my portfolio. Code on [GitHub](https://github.com/E54Sacha/polarity-game).
 
 ## Screenshots to add
 

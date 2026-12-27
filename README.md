@@ -33,14 +33,14 @@ flowchart LR
   DB -->|GET /runs| Analyst["playtest-analyst<br/>subagent"]
 ```
 
-Unity's 2D physics moves the player, and each magnet adds its own force: a vector toward or away from the magnet, strongest at its surface and fading to zero at the edge of its range. `LevelFlow` runs each level's state machine. When an attempt ends, the browser sends it to the portfolio's API, even if the page is being closed. The `playtest-analyst` subagent from [claude-dev-toolkit](https://github.com/E54Sacha/claude-dev-toolkit) reads those runs and suggests balance changes with numbers.
+Unity's 2D physics moves the player, and each magnet adds its own force: a vector toward or away from the magnet, strongest at its surface and fading to zero at the edge of its range. The player is a small state machine (playing, dying, complete), and `LevelFlow` tracks each level's time, deaths and result. When an attempt ends, the browser sends it to the portfolio's API, even if the page is being closed. The `playtest-analyst` subagent from [claude-dev-toolkit](https://github.com/E54Sacha/claude-dev-toolkit) reads those runs and suggests balance changes with numbers.
 
 ## Run it locally
 
 **Requirements:** Unity 6000.0.85f2 (Unity 6 LTS) with the **WebGL Build Support** module.
 
 ```bash
-git clone https://github.com/E54Sacha/unity-game.git
+git clone https://github.com/E54Sacha/polarity-game.git
 ```
 
 1. Open the folder in Unity Hub (*Add → Add project from disk*) and open it.
@@ -75,3 +75,7 @@ REQUIREMENTS.md    scope, day-by-day plan and definition of done
 
 - Levels are built from code, which is great for tests and diffs but slow to tweak by eye; a small level editor would make balancing faster.
 - Telemetry is one record per attempt; recording the player's path would show *how* people fail, not just where.
+
+## License
+
+The code is under the MIT license, see [LICENSE](LICENSE). The sounds are CC0 ([credits](Assets/Audio/CREDITS.md)) and the Exo 2 font is under the [SIL Open Font License](Assets/Art/Fonts/OFL.txt).
