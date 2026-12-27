@@ -18,7 +18,7 @@ Copy these into the itch.io project page (Dashboard → Create new project / Edi
 | Tags | magnets, physics, puzzle-platformer, short, minimalist, neon, touch, 2d |
 | Average session | A few minutes |
 | Inputs | Keyboard, Mouse, Touchscreen |
-| Visibility | **Draft** for the friends playtest, **Public** on launch day |
+| Visibility | **Public** since 2026-12-27 |
 
 ## Description
 

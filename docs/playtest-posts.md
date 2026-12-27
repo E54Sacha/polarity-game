@@ -8,7 +8,9 @@ Don't change the build while collecting runs, so they all measure the same game.
 
 ## itch.io, "Get Feedback" board (https://itch.io/board/255031/get-feedback)
 
-Comment on someone else's game first: the board asks for it. One topic per project.
+The board is for humans only (its rules ban AI agents), so I post this myself, in my own words: the text
+below is only a starting point. Comment on someone else's game first, say what feedback I want, and keep to
+one topic per project.
 
 **Title:** Polarity: a 5-level platformer where you can't jump, only flip your magnetic colour
 

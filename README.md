@@ -2,9 +2,9 @@
 
 > A short 2D browser puzzle-platformer where you can't jump: you flip your magnetic polarity to be pulled toward or pushed away from magnets, across 5 levels.
 
-<!-- TODO: demo GIF (30-60 s). Record it, save it as docs/demo.gif, then replace this comment with: ![Demo](docs/demo.gif) -->
+![Levels 1 and 5 being solved](docs/images/demo.gif)
 
-<!-- TODO: play link once the itch.io page is public: **[Play it on itch.io](https://sacha-cn.itch.io/polarity)** -->
+**[Play it on itch.io](https://sacha-cn.itch.io/polarity)** (free, in the browser)
 
 ![Unity](https://img.shields.io/badge/Unity_6-000000?logo=unity&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?logo=dotnet&logoColor=white)
